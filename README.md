@@ -1,1 +1,1 @@
-# certificates-and-accredations
+# certifications
